@@ -23,6 +23,12 @@ AgentSkills.io-compatible skills for Claude Code, OpenClaw, Windsurf, and other 
 
 ---
 
+## 📊 My 2026 on GitHub
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=robansuini&theme=0)](https://git-wrapped.com/profiles/robansuini)
+
+---
+
 ## 🌍 Connect
 
 - 🐦 **Twitter/X:** [@robansuini](https://x.com/robansuini)
